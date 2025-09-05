@@ -1,0 +1,22 @@
+{
+  "name": "solana-wallet-educational",
+  "version": "1.0.0",
+  "description": "Educational program for understanding Solana wallet generation and balance checking",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["solana", "educational", "blockchain", "cryptocurrency"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "chalk": "^5.3.0",
+    "ora": "^8.1.1",
+    "bs58": "^6.0.0"
+  }
+}
